@@ -1,8 +1,3 @@
-# Basic Template
-As a < WHO >, I want < WHAT > so that < WHY >.
-
-Acceptance Criteria
-
 # Login
 As a user, I want to create my own account so that I may log in.
 
@@ -79,7 +74,10 @@ Acceptance Criteria
 * Users can view their shopping cart and remove items as needed
 * Users should be able to perform a transaction to complete their purchase from the shopping cart page
 
-# Basic Template
-As a < WHO >, I want < WHAT > so that < WHY >.
+# Favorites Page
+As a user, I want the ability to save products as favorites so that I may view them all in one page at a later time.
 
 Acceptance Criteria
+* The favorites page will be accessible via the user login drop drown
+* Users should be able to favorite products via the product page and detail page
+* Users should be able to delete products via the favorites page
