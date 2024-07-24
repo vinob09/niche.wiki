@@ -2,6 +2,7 @@ Initial Wireframes for Niche. **Incomplete: Past Orders, Individual Category Pag
 
 To be updated on current files:
 
+* Home Page Content
 * Image placeholders will include title, description, price, and add to cart option
 * Graphics to explain hover functionality 
 * Accurate Color Palette (optional)
