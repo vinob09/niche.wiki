@@ -5,6 +5,7 @@ To be updated on current files:
 * Home Page Content
 * Image placeholders will include title, description, price, and add to cart option
 * Graphics to explain hover functionality 
+* Shopping Cart Page Details
 * Accurate Color Palette (optional)
 * Group Feedback
 
