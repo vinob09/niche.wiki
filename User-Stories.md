@@ -57,4 +57,7 @@ Acceptance Criteria
 * On the user profile menu there will be a 'Manage Products' button
 * it will redirect the user to a page that displays their products on the site
 > * if none exist, have a "add product" button
+* Each product tile will have two buttons
+> 1. Edit
+> 2. Delete
 
