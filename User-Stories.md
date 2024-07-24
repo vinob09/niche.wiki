@@ -30,7 +30,7 @@ Acceptance Criteria
 Bonus Criteria:
 * Between the menu bar and the tiles of products, there should be a 'Most Loved' row of products ordered by highest rating
 
-# Products Page
+# Product's Page
 As a user, I want to see a product page with the details, photos and reviews of a product so that I may decide to buy it or not.
 
 Acceptance Criteria
@@ -38,4 +38,23 @@ Acceptance Criteria
 > 1. Product Photos
 > 2. Product pricing and description (add to cart button)
 > 3. reviews
-* 
+* If logged in and not the owner of the product: 
+> * The add to cart button will be visible
+> * The add to cart button will add the item to the current cart
+
+# Add a Product
+As a logged in user, I want to add my own product so that I may sell it.
+
+Acceptance Criteria
+* On the user profile menu there will be a 'Sell on niche' button
+* The button will redirect to a /addproduct page with a form to enter the product's details
+* The form submission will redirect to the new product's detail page
+
+# User's Product Page
+As a logged in user, I want a page for my personal products, so that I can edit and delete them.
+
+Acceptance Criteria
+* On the user profile menu there will be a 'Manage Products' button
+* it will redirect the user to a page that displays their products on the site
+> * if none exist, have a "add product" button
+
