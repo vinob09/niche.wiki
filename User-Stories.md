@@ -13,6 +13,13 @@ Acceptance Criteria
 * The logout function will be available via the header
 * Upon user logout it will redirect to the home page
 
+# Demo User
+As a user, I want to be able to login via a demo user, so that I may view the benefits of having an account.
+
+Acceptance Criteria 
+* the demo login button will be available as an option on the user profile drop down
+* The demo login will have it's own products, reviews, favorites, and shopping cart data loaded for examples.
+
 # Home Page
 As a user, I want to see a home page with random products, so that I may choose what to view.
 
