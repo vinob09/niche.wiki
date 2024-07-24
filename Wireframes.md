@@ -1,4 +1,11 @@
-Initial Wireframes for Niche (will be updated). **Incomplete: Past Orders, Individual Category Page, Product Review Form, Payment Form Modal...**
+Initial Wireframes for Niche. **Incomplete: Past Orders, Individual Category Page, Product Review Form, Payment Form Modal...**
+
+To be updated on current files:
+
+* Image placeholders will include title, description, price, and add to cart option
+* Graphics to explain hover functionality 
+* Accurate Color Palette (optional)
+* Group Feedback
 
 ![NicheHome](https://github.com/user-attachments/assets/ad5e9db7-e6f4-4907-b87b-cbb26a4747c7)
 ![NichSignUpModal](https://github.com/user-attachments/assets/09eb53fd-90d9-42a4-b4ee-9a3dfc20ae9f)
