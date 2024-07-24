@@ -31,5 +31,11 @@ Bonus Criteria:
 * Between the menu bar and the tiles of products, there should be a 'Most Loved' row of products ordered by highest rating
 
 # Products Page
+As a user, I want to see a product page with the details, photos and reviews of a product so that I may decide to buy it or not.
 
-
+Acceptance Criteria
+* The page will be mainly divided into 3 sections.
+> 1. Product Photos
+> 2. Product pricing and description (add to cart button)
+> 3. reviews
+* 
