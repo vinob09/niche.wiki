@@ -1,5 +1,3 @@
-![niche-schema](https://github.com/user-attachments/assets/a5b6851b-0d70-4fca-82bf-a0c72c7b2888)
-
 ## `Users`
 
 | column name       | data type | details                   |
