@@ -61,3 +61,25 @@ Acceptance Criteria
 > 1. Edit
 > 2. Delete
 
+# Reviews
+As a user, I want to access to reviews so that I may see each product's reviews on their page.
+
+Acceptance Criteria
+* The product's detail page will show all of the reviews tied to that product
+* if logged in, users who do not own the product should be able to enter a review (once per product)
+* if logged in, users who wrote a review should be able to edit their personal review
+* if logged in, users should be able to delete their own review from the product's page
+
+# Shopping Cart
+As a user, I want to add items to a shopping cart so that I may checkout multiple items at a time.
+
+Acceptance Criteria
+* The shopping cart will be available via it's own button at the header of each page
+* All Users will be able to add items to the shopping cart via the "add to cart" button 
+* Users can view their shopping cart and remove items as needed
+* Users should be able to perform a transaction to complete their purchase from the shopping cart page
+
+# Basic Template
+As a < WHO >, I want < WHAT > so that < WHY >.
+
+Acceptance Criteria
