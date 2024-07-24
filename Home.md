@@ -1,0 +1,3 @@
+Welcome to the niche wiki!
+
+**niche** is a fictional web store meant to provide users the ability to browse custom wares made by independent artists, designers and hobbyists! The features and functionalities of this project is meant to replicate that of Etsy. 
