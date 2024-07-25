@@ -42,6 +42,7 @@ This page displays a variety of products, pertaining to a certain category selec
 
 This page displays a form with which a logged in user can create a new product to be sold, as well as a navigation bar with a search bar, categories drop down button, favorites button, shopping cart, and an account menu button.
 
+* `GET /products/new-product`
 * `POST /products/new-product`
 
 ## `/products/my-products`
