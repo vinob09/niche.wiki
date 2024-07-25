@@ -30,7 +30,7 @@
          id: 3,
          seller_id: 2,
          category_id: 3,
-         name: 'Exhaust'
+         name: 'Exhaust',
          description: "Titanium Exhaust",
          price: 1000
       }
@@ -40,7 +40,7 @@
          id: 3,
          seller_id: 2,
          category_id: 3,
-         name: 'Exhaust'
+         name: 'Exhaust',
          description: "Titanium Exhaust",
          price: 1000
       }
@@ -51,15 +51,15 @@
          seller_id: 1,
          category_id: 1,
          name: 'Necklace',
-         description: "",
+         description: "fake but worth it",
          price: 100
       },
       2: {
          id: 2,
          seller_id: 1,
          category_id: 2,
-         name: 'Hair Clip'
-         description: "",
+         name: 'Hair Clip',
+         description: "looks like a row of books",
          price: 20
       },
    },
