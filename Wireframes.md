@@ -1,4 +1,4 @@
-Initial Wireframes for Niche. **Incomplete: Past Orders, Individual Category Page, Product Review Form, Payment Form Modal...**
+Initial Wireframes for Niche. **Incomplete: Individual Category Page, Product Review Form, Payment Form Modal, Bonus Past Orders,...**
 
 To be updated on current files:
 
