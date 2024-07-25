@@ -1,4 +1,4 @@
-![niche-schema](https://github.com/user-attachments/assets/008ea265-4e4b-4c35-934d-14512ec6d84f)
+![niche-schema](https://github.com/user-attachments/assets/90d3ec02-b797-4e9f-8af7-4069f97979fc)
 
 ## `Users`
 
@@ -25,18 +25,43 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | seller_id   | integer   | not null, foreign key |
+| category_id | integer   | not null, foreign key |
 | name        | string    | not null              |
 | description | string    | not null              |
 | price       | decimal   | not null              |
-| category    | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
 * `seller_id` references `Users` table
+* `category_id` references `Categories` table
 * `Products` has many `ShoppingCart` associations
+* `Products` has many `ProductImages` associations
 * `Products` has many `Favorites` associations
 * `Products` has many `Reviews` associations
 * **Bonus**: `Products` has many `BonusPastOrders` associations
+
+## `ProductImages`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| product_id  | integer   | not null, foreign key |
+| url         | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+* `product_id` references `Products` table
+
+## `Categories`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| category_name | string    | not null              |
+| created_at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
+
+* `Categories` has many `Products` associations
 
 ## `Reviews`
 
@@ -60,6 +85,7 @@
 | id            | integer   | not null, primary key          |
 | user_id       | integer   | not null, foreign key          |
 | product_id    | integer   | not null, foreign key          |
+| quantity      | integer   | not null                       |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
