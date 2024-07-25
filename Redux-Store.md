@@ -15,7 +15,7 @@
          seller_id: 1,
          category_id: 1,
          name: 'Necklace',
-         description: "",
+         description: "fake but worth it",
          price: 100
       },
       2: {
@@ -23,7 +23,7 @@
          seller_id: 1,
          category_id: 2,
          name: 'Hair Clip'
-         description: "",
+         description: "looks like a row of books",
          price: 20
       },
       3: {
