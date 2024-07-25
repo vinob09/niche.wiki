@@ -22,7 +22,7 @@
          id: 2,
          seller_id: 1,
          category_id: 2,
-         name: 'Hair Clip'
+         name: 'Hair Clip',
          description: "looks like a row of books",
          price: 20
       },
