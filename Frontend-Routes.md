@@ -26,6 +26,14 @@ This page displays a variety of products, a highlighted section for best sellers
 
 * `GET /`
 
+## `/categories/category_id`
+
+### Individual Category Page
+
+This page displays a variety of products, pertaining to a certain category selected by the user, as well as a navigation bar with a search bar, categories drop down button, shopping cart, and login/signup or an account menu button.  Each product has a preview Image, its price, and a favorite button._if the product does not belong to the currently logged in user_. Users can navigate to a products detail page from this page.
+
+* `GET /categories/:category_id`
+
 
 
 ## `/products/new-product`
