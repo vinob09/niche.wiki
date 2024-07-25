@@ -7,3 +7,5 @@
 ## [User Stories](https://github.com/vinob09/niche/wiki/User-Stories)
 
 ## [Database Schema](https://github.com/vinob09/niche/wiki/Database-Schema)
+
+## [Redux Store](https://github.com/vinob09/niche/wiki/Redux-Store)
