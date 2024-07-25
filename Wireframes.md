@@ -1,20 +1,19 @@
-Initial Wireframes for Niche. **Incomplete: Individual Category Page, Product Review Form, Past Orders, Bonus Search Page ...**
+Wireframes for Niche. **Not included: Bonus Search Page** 
 
 To be updated on current files:
-
-* Home Page Content
-* Remove Seller Profile Page Option
-* Image placeholders will include title, description, price, and add to cart option
-* Graphics to explain hover functionality 
-* Shopping Cart Page Details
-* Accurate Color Palette (optional)
 * Group Feedback
 
-![NicheHome](https://github.com/user-attachments/assets/ad5e9db7-e6f4-4907-b87b-cbb26a4747c7)
-![NichSignUpModal](https://github.com/user-attachments/assets/09eb53fd-90d9-42a4-b4ee-9a3dfc20ae9f)
-![NicheProductForm](https://github.com/user-attachments/assets/890abf99-d0a2-4ee8-86d5-e4b678d9029d)
-![NicheProfile](https://github.com/user-attachments/assets/8d230a7b-d884-4d79-8215-e62439130f10)
-![NicheProductDetail](https://github.com/user-attachments/assets/95992e76-2db0-46e7-978c-b140fe1175a2)
-![NicheFavoritesPage](https://github.com/user-attachments/assets/eefd51bc-9942-4892-b027-a19811d6816c)
-![NicheCategoriesModal](https://github.com/user-attachments/assets/2a9eac4b-bb3d-4da9-b37f-a3f293f1c8b1)
-![NicheShoppingCart](https://github.com/user-attachments/assets/7003ee7b-01f7-478d-8e3a-d35c941f5d79)
+
+![NicheHomePage](https://github.com/user-attachments/assets/0f5b0da8-4ea9-467b-a54f-6707743c750d)
+![NicheCategoryModal](https://github.com/user-attachments/assets/acd167ca-abea-434b-a85b-b54b9d1a2284)
+![NicheCategoryPage](https://github.com/user-attachments/assets/1f8b06b2-8430-4d7e-8848-53f9bfc4f848)
+![NicheLoginSignup](https://github.com/user-attachments/assets/fe2d3ed3-88a3-46c3-ac36-4faccd6ce2d8)
+![NicheNewProductForm](https://github.com/user-attachments/assets/8b0f7d0a-400b-461e-a521-d0f9c8558ba3)
+![NicheProductDetail](https://github.com/user-attachments/assets/5196d96d-804e-4c57-823f-6a73dfc6fe45)
+![NicheFavorites](https://github.com/user-attachments/assets/e775b0ba-7144-4fa8-8062-aa757a17edc7)
+![NicheMyProducts](https://github.com/user-attachments/assets/b5c81e7b-9c3d-4026-b435-c7fb5c791f12)
+![NicheUserProfile](https://github.com/user-attachments/assets/286d376d-ba33-4825-8992-b7c508dc3e6e)
+![NicheShoppingCart](https://github.com/user-attachments/assets/3a0cb723-1b57-4989-8f5c-089da1072cbf)
+![NicheReviewForm](https://github.com/user-attachments/assets/a5c0fb5c-a
+![NichePastOrders](https://github.com/user-attachments/assets/d27424d5-85db-4b41-a792-ecdeff9d2946)
+867-482c-9414-d80405485c8c)
