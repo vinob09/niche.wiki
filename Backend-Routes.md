@@ -22,7 +22,7 @@ user's information.
 * `POST /api/users`
 
 ## Products
-A logged in user may view all store Products, and has the ability to also create, update and delete one of their own Products. A user that is not logged in may view all store Products and get all the details of any one product. 
+A logged in user may view all store Products, and also has the ability to create, update and delete one of their own Products. A user that is not logged in may view all store Products and get all the details of any one product. 
 
 ### Get all Products
 Returns all products.
