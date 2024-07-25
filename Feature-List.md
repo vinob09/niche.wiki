@@ -13,7 +13,7 @@
 1. Users should be able to view all products added to their cart.
 2. Users should be able to add products to their shopping cart.
 3. Users should be able to remove products from their shopping cart.
-4. Users should be able to preform a "transaction" to complete their purchase.
+4. Users should be able to perform a "transaction" to complete their purchase.
 ## Favorites
 1. Users should be able to view all of their favorite products.
 2. Users should be able to favorite products.
