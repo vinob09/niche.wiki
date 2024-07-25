@@ -1,9 +1,5 @@
 Wireframes for Niche. **Not included: Bonus Search Page** 
 
-To be updated on current files:
-* Group Feedback
-
-
 ![NicheHomePage](https://github.com/user-attachments/assets/0f5b0da8-4ea9-467b-a54f-6707743c750d)
 ![NicheCategoryModal](https://github.com/user-attachments/assets/acd167ca-abea-434b-a85b-b54b9d1a2284)
 ![NicheCategoryPage](https://github.com/user-attachments/assets/1f8b06b2-8430-4d7e-8848-53f9bfc4f848)
