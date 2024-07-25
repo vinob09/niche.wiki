@@ -12,4 +12,6 @@
 
 ## [User Stories](https://github.com/vinob09/niche/wiki/User-Stories)
 
+## [Wireframes](https://github.com/vinob09/niche/wiki/Wireframes)
+
 
