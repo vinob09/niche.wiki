@@ -1,3 +1,5 @@
+![niche-schema](https://github.com/user-attachments/assets/008ea265-4e4b-4c35-934d-14512ec6d84f)
+
 ## `Users`
 
 | column name       | data type | details                   |
@@ -58,8 +60,6 @@
 | id            | integer   | not null, primary key          |
 | user_id       | integer   | not null, foreign key          |
 | product_id    | integer   | not null, foreign key          |
-| name          | string    | not null                       |
-| price         | decimal   | not null                       |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
@@ -73,8 +73,6 @@
 | id            | integer   | not null, primary key          |
 | user_id       | integer   | not null, foreign key          |
 | product_id    | integer   | not null, foreign key          |
-| name          | string    | not null                       |
-| star_rating   | integer   | not null                       |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
@@ -88,8 +86,6 @@
 | id            | integer   | not null, primary key          |
 | user_id       | integer   | not null, foreign key          |
 | product_id    | integer   | not null, foreign key          |
-| name          | string    | not null                       |
-| price         | decimal   | not null                       |
 | purchase_date | datetime  | not null                       |
 | has_reviewed  | boolean   | not null                       |
 | created_at    | datetime  | not null                       |
