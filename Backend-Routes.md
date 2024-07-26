@@ -1,5 +1,3 @@
-**>>>In progress; some routes may need to be discussed<<<**
-
 # API Backend Routes
 
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
@@ -21,16 +19,20 @@ Creates a new user, logs them in as the current user, and returns the current
 user's information.
 * `POST /api/users`
 
-## Products
+## Products & Categories
 A logged in user may view all store Products, and also has the ability to create, update and delete one of their own Products. A user that is not logged in may view all store Products and get all the details of any one product. 
 
 ### Get all Products
 Returns all products.
-* `GET /api/products` 
+* `GET /api/products`
+
+### Get all Categories
+Returns all categories.
+* `GET /api/categories` 
 
 ### Get all Products by a specific Category
 Returns all products listed under the specified category.
-* `GET /api/products/:categoryId`
+* `GET /api/products/categories/:categoryId`
 
 ### Get all Products owned by the Current User
 Returns all the products created by the current user. Requires authorized user permission.
@@ -61,14 +63,14 @@ Creates and returns a new image for the product specified by id.
 
 ### Delete an Image to a Product
 Deletes an existing image for a product. 
-* `DELETE /api/product-images/:productId`
+* `DELETE /api/products/:productId/images/:imageId`
 
 ## Reviews
 Users can view all reviews of a specific product, while logged in users that have purchased a product may write a new review for that particular product. 
 
-### Get all Reviews of the Current User
-Returns all the reviews written by the current user.
-* `GET /api/reviews/current` 
+### Get all Reviews 
+Returns all the reviews.
+* `GET /api/reviews` 
 
 ### Get all Reviews by a Product's Id
 Returns all the reviews that belong to a product specified by id.
@@ -91,15 +93,15 @@ Users may view, add to, update or remove products from their cart at any time. R
 
 ### Get all Products currently in their ShoppingCart
 Returns all products in the current user's cart. 
-* `GET /api/cart`
+* `GET /api/cart/:userId`
 
 ### Add a Product to the ShoppingCart
 Adds a product to the current user's cart specified by the product's id.
-* `POST /api/cart/:cartId/products/:productId`
+* `POST /api/cart/:userId/:productId`
 
 ### Delete a Product from the ShoppingCart
 Removes a product from the current user's cart specified by the product's id.
-* `DELETE /api/cart/:cartId/products/:productId`
+* `DELETE /api/cart/:userId/:productId`
 
 ## Favorites
 Users can browse products and add or remove them as a "favorite." Requires an authenticated logged in user.
@@ -116,7 +118,7 @@ Adds a product to the "favorite" list.
 Removes a product in the "favorite" list.
 * `DELETE /api/favorites/products/:productId`
 
-## BonusPastOrders
+## PastOrders
 Authenticated & authorized users may view past orders and can reorder any products from this page. 
 
 ### Get all PastOrders
@@ -125,4 +127,4 @@ Returns all product's purchased in the past.
 
 ### Add a PastOrder to the ShoppingCart
 Adds a past order product to a new shopping cart.
-* `POST /api/past-orders/products/:productId`
+* `POST /api/cart/:userId/:productId`
