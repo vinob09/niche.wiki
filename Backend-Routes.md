@@ -12,23 +12,27 @@ Returns information about the current user in the session.
 ### Log In a User
 Logs in a current user with valid credentials and returns the current user's
 information.
-* `POST api/session`
+* `POST /api/login`
+
+### Log Out a User
+Log out the current user.
+* `GET /api/logout`
 
 ### Sign Up a User
 Creates a new user, logs them in as the current user, and returns the current
 user's information.
-* `POST /api/users`
+* `POST /api/signup`
 
 ## Products & Categories
-A logged in user may view all store Products, and also has the ability to create, update and delete one of their own Products. A user that is not logged in may view all store Products and get all the details of any one product. 
+A logged in user may view all store Products, and has the ability to also create, update and delete one of their own Products. A user that is not logged in may view all store Products and get all the details of any one product. 
 
 ### Get all Products
 Returns all products.
-* `GET /api/products`
+* `GET /api/products` 
 
 ### Get all Categories
 Returns all categories.
-* `GET /api/categories` 
+* `GET /api/categories`
 
 ### Get all Products by a specific Category
 Returns all products listed under the specified category.
@@ -66,7 +70,7 @@ Deletes an existing image for a product.
 * `DELETE /api/products/:productId/images/:imageId`
 
 ## Reviews
-Users can view all reviews of a specific product, while logged in users that have purchased a product may write a new review for that particular product. 
+Users can view all reviews of a specific product, while logged in users that have purchased a product in the past may write a new review for that particular product. 
 
 ### Get all Reviews 
 Returns all the reviews.
@@ -88,7 +92,7 @@ Updates and returns an existing review written by the current authenticated user
 Deletes an existing review written by the current authenticated user.
 * `DELETE /api/reviews/:reviewId` 
 
-## ShoppingCart
+## ShoppingCartItems
 Users may view, add to, update or remove products from their cart at any time. Requires an authenticated logged in user. 
 
 ### Get all Products currently in their ShoppingCart
@@ -125,6 +129,6 @@ Authenticated & authorized users may view past orders and can reorder any produc
 Returns all product's purchased in the past.
 * `GET /api/past-orders`
 
-### Add a PastOrder to the ShoppingCart
+### Add a PastOrder to the ShoppingCartItems
 Adds a past order product to a new shopping cart.
-* `POST /api/cart/:userId/:productId`
+* `POST /api/cart/:purchaser_id/:productId`
