@@ -1,4 +1,4 @@
-![niche-schema](https://github.com/user-attachments/assets/90d3ec02-b797-4e9f-8af7-4069f97979fc)
+![niche-schema](https://github.com/user-attachments/assets/6afa98f2-e10c-454b-b8d1-540184b9e733)
 
 ## `Users`
 
@@ -17,7 +17,7 @@
 * `Users` has many `ShoppingCart` associations
 * `Users` has many `Favorites` associations
 * `Users` has many `Reviews` associations
-* **Bonus**: `Users` has many `BonusPastOrders` associations
+* `Users` has many `PastOrders` associations
 
 ## `Products`
 
@@ -38,7 +38,7 @@
 * `Products` has many `ProductImages` associations
 * `Products` has many `Favorites` associations
 * `Products` has many `Reviews` associations
-* **Bonus**: `Products` has many `BonusPastOrders` associations
+* `Products` has many `PastOrders` associations
 
 ## `ProductImages`
 
@@ -84,13 +84,13 @@
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | user_id       | integer   | not null, foreign key          |
-| product_id    | integer   | not null, foreign key          |
+| product_ids   | integer   | not null, foreign key          |
 | quantity      | integer   | not null                       |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
 * `user_id` references `Users` table
-* `product_id` references `Products` table
+* `product_ids` references `Products` table
 
 ## `Favorites`
 
@@ -105,17 +105,17 @@
 * `user_id` references `Users` table
 * `product_id` references `Products` table
 
-## **Bonus** `BonusPastOrders`
+## `PastOrders`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | user_id       | integer   | not null, foreign key          |
-| product_id    | integer   | not null, foreign key          |
+| product_ids   | integer   | not null, foreign key          |
 | purchase_date | datetime  | not null                       |
 | has_reviewed  | boolean   | not null                       |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
 * `user_id` references `Users` table
-* `product_id` references `Products` table
+* `product_ids` references `Products` table
