@@ -58,7 +58,7 @@ This page displays all of the current logged in users currently listed products,
 
 ### Product Detail Page
 
-This page displays the specific details of a product, including it's images, list date, pricing, category, and all of the products review data, a Favorite button, as well as a navigation bar with a search bar, categories drop down button, favorites, shopping cart, and login/signup or an account menu button. The user is able to view the product details, add a product to their favorites, and add a product to their cart, with the ability to adjust the quantity.
+This page displays the specific details of a product, including it's images, list date, pricing, category, and all of the products review data, a Favorite button, as well as a navigation bar with a search bar, categories drop down button, favorites, shopping cart, and login/signup or an account menu button. The user is able to view the product details, add a product to their favorites, and add a product to their cart, with the ability to adjust the quantity._If the user has purchased the product already, the user will have the information to leave a review for the product or edit/delete an existing review if the user has not done so.
 
 * `GET /products/:product_id`
 
