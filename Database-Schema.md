@@ -112,6 +112,7 @@
 | id            | integer   | not null, primary key          |
 | user_id       | integer   | not null, foreign key          |
 | product_ids   | integer   | not null, foreign key          |
+| cart_id       | integer   | not null, foreign key          |
 | purchase_date | datetime  | not null                       |
 | has_reviewed  | boolean   | not null                       |
 | created_at    | datetime  | not null                       |
@@ -119,3 +120,4 @@
 
 * `user_id` references `Users` table
 * `product_ids` references `Products` table
+* `cart_id` references `ShoppingCart` table
