@@ -1,4 +1,5 @@
 ![niche-schema](https://github.com/user-attachments/assets/17e53501-2fcd-4781-9023-754ea074b3b6)
+[DB Schema Link](https://dbdiagram.io/d/niche-66a3175f8b4bb5230e656b97)
 
 ## `Users`
 
