@@ -12,16 +12,16 @@ Returns information about the current user in the session.
 ### Log In a User
 Logs in a current user with valid credentials and returns the current user's
 information.
-* `POST /api/login`
+* `POST /api/auth/login`
 
 ### Log Out a User
 Log out the current user.
-* `GET /api/logout`
+* `GET /api/auth/logout`
 
 ### Sign Up a User
 Creates a new user, logs them in as the current user, and returns the current
 user's information.
-* `POST /api/signup`
+* `POST /api/auth/signup`
 
 ## Products & Categories
 A logged in user may view all store Products, and has the ability to also create, update and delete one of their own Products. A user that is not logged in may view all store Products and get all the details of any one product. 
