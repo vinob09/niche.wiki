@@ -7,7 +7,7 @@ Upon navigating to the application, current users may sign up to the application
 
 ### Get the Current User
 Returns information about the current user in the session.
-* `GET /api/session`
+* `GET /api/auth`
 
 ### Log In a User
 Logs in a current user with valid credentials and returns the current user's
