@@ -6,7 +6,7 @@
 
 ## [Database Schema](https://github.com/vinob09/niche/wiki/Database-Schema)
 
-## [Feature List](https://github.com/vinob09/niche/wiki/Feature-List)
+## [MVP Feature List](https://github.com/vinob09/niche/wiki/MVP-Feature-List)
 
 ## [Frontend Routes](https://github.com/vinob09/niche/wiki/Frontend-Routes)
 
